@@ -1,42 +1,139 @@
-# LibraDesk - Library Management System
 
-A complete, responsive library management dashboard built with HTML5, CSS3, and vanilla JavaScript. It uses browser LocalStorage, so all records remain available after a refresh without a backend or database setup.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+</head>
+<body>
 
-## Features
+    <h1>Library Management System</h1>
 
-- Dashboard with live inventory and transaction statistics
-- Add, edit, view, search, filter, and delete books
-- Add, edit, view, search, and delete students
-- Issue available books and automatically update stock
-- Return issued books and highlight overdue records
-- Search and filter transaction history
-- Input validation, confirmation prompts, and success/error notifications
-- Responsive desktop, tablet, and mobile layout
-- Realistic sample data on first launch
+    <h2>A Technology-Based Approach to Managing Library Operations</h2>
 
-## Run the Project
+    <hr>
 
-1. Download or clone this repository.
-2. Open `index.html` in any modern browser.
-3. Use the sidebar to manage books, students, and transactions.
+    <h2>Introduction</h2>
 
-No build step, package installation, or server is required.
+    <p>
+        The Library Management System is a technology-based project designed
+        to manage library activities in an easy and efficient way.
+    </p>
 
-## Data Storage
+    <p>
+        Traditional library management involves difficulties in maintaining
+        book records, managing student details, tracking issued books,
+        and handling return dates.
+    </p>
 
-The application stores its data under the `libraDeskData` key in browser LocalStorage. Clearing site data from the browser removes all records and restores the sample data on the next launch.
+    <p>
+        This project explores how technology can simplify library operations
+        and make book management faster, easier, and more organized.
+    </p>
 
-## Project Files
+    <hr>
 
-- `index.html` - application structure and interface
-- `style.css` - responsive design and animations
-- `script.js` - data, validation, CRUD, issuing, returning, and rendering logic
+    <h2>Features</h2>
 
-## Demo Workflow
+    <ol>
+        <li>Book Management</li>
+        <li>Student Management</li>
+        <li>Book Issue Management</li>
+        <li>Book Return Management</li>
+        <li>Search Books</li>
+        <li>Book Availability Status</li>
+        <li>User-Friendly Interface</li>
+    </ol>
 
-1. Add a book from **Books**.
-2. Add a student from **Students**.
-3. Open **Transactions** and select **Issue a Book**.
-4. Choose the student, available book, issue date, and due date.
-5. Return the book from the transaction table.
-6. Refresh the page to confirm the records persist.
+    <hr>
+
+    <h2>Technology Stack</h2>
+
+    <ol>
+        <li>Frontend: HTML5, CSS3, JavaScript</li>
+        <li>Code Editor: Visual Studio Code</li>
+        <li>Version Control: Git and GitHub</li>
+        <li>Deployment: Vercel</li>
+    </ol>
+
+    <hr>
+
+    <h2>Installation Instructions</h2>
+
+    <h3>Step 1: Clone the Repository</h3>
+
+    <pre><code>git clone https://github.com/your-username/Library-Management-System.git</code></pre>
+
+    <h3>Step 2: Open Project Folder</h3>
+
+    <pre><code>cd Library-Management-System</code></pre>
+
+    <h3>Step 3: Open in VS Code</h3>
+
+    <pre><code>code .</code></pre>
+
+    <h3>Step 4: Run the Project</h3>
+
+    <p>
+        Open the index.html file in your browser to run the project.
+    </p>
+
+    <hr>
+
+    <h2>Project Objectives</h2>
+
+    <ol>
+        <li>Make library management easier and faster.</li>
+        <li>Maintain proper records of books.</li>
+        <li>Manage student and library information.</li>
+        <li>Reduce manual paperwork.</li>
+        <li>Improve book issuing and returning processes.</li>
+    </ol>
+
+    <hr>
+
+    <h2>Future Improvements</h2>
+
+    <ol>
+        <li>Student Login System</li>
+        <li>Admin Dashboard</li>
+        <li>Online Book Reservation</li>
+        <li>Automatic Fine Calculation</li>
+        <li>Database Integration</li>
+        <li>Book Issue and Return Notifications</li>
+    </ol>
+
+    <hr>
+
+    <h2>Our Vision</h2>
+
+    <p>
+        Our vision is to make library management more efficient,
+        organized, and accessible through modern technology.
+    </p>
+
+    <hr>
+
+    <h2>Developer</h2>
+
+    <p><strong>Prayag Pandey</strong></p>
+
+    <p>Computer Engineering Student</p>
+
+    <p>
+        Interested in Software Development, Artificial Intelligence,
+        and Web Technologies.
+    </p>
+
+    <hr>
+
+    <h2>License</h2>
+
+    <p>
+        This project is created for educational and academic purposes.
+    </p>
+
+</body>
+</html>
+
